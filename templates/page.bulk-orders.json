@@ -109,12 +109,12 @@
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "500+ pieces",
+            "text_1": "100+ pieces",
             "text_2": "30%",
             "text_3": "off",
-            "text_4": "Custom fabric sourcing",
-            "text_5": "Private sample run",
-            "text_6": "30 – 45 day dispatch",
+            "text_4": "Special bulk pricing",
+            "text_5": "Custom design options",
+            "text_6": "Ideal for businesses & resellers",
             "text_7": "Branded packaging & inserts"
           }
         }
@@ -140,9 +140,9 @@
         "text_6": "Phone / WhatsApp",
         "text_7": "Field 1",
         "text_8": "Approximate quantity",
-        "text_9": "30 – 99 pieces",
-        "text_10": "100 – 499 pieces",
-        "text_11": "500+ pieces",
+        "text_9": "10+ pieces",
+        "text_10": "50+ pieces",
+        "text_11": "100+ pieces",
         "text_12": "Field 2",
         "text_13": "Needed by",
         "text_14": "2 – 3 weeks",

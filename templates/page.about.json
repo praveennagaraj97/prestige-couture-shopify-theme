@@ -1,40 +1,77 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "content_1": {
       "type": "about-1",
-      "settings": {}
+      "settings": {
+        "text_1": "Woven With Intention",
+        "text_3": "Our Story",
+        "copy_4": "Born from an architect’s eye and a love for everyday comfort, Krithi Weaves brings together thoughtful design, breathable fabrics, and effortless style.\nWe create clothing that feels as good as it looks — made for everyday life and the Indian weather."
+      }
     },
     "content_2": {
       "type": "about-2",
-      "settings": {}
+      "settings": {
+        "text_1": "A Thoughtful Approach to Everyday Wear",
+        "text_3": "Founder working in the studio",
+        "text_4": "Made with intention. Worn with ease.",
+        "copy_5": "Krithi Weaves began with a simple thought: why should you have to choose between looking good and feeling comfortable?",
+        "copy_6": "Founded by an architect, our approach to clothing is rooted in simplicity, functionality, and thoughtful design. Inspired by the need for breathable, easy-to-wear outfits, we create timeless pieces that let you move freely and feel confident.",
+        "copy_7": "From fabric selection to the final silhouette, every detail is considered. And we believe beautiful, well-designed clothing should be accessible to everyone."
+      }
     },
     "content_3": {
       "type": "about-3",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "Thoughtful Design",
+            "copy_2": "Architect-inspired silhouettes with clean lines, simplicity, and purpose."
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "Everyday Comfort",
+            "copy_2": "Soft, breathable cottons selected with the Indian climate in mind."
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "Effortless Style",
+            "text_2": "Minimal, timeless designs that make everyday dressing easy."
+          }
         },
         "item_4": {
           "type": "item_4",
-          "settings": {}
+          "settings": {
+            "text_1": "Made for Real Life",
+            "text_2": "Comfortable fits and easy silhouettes that move with you."
+          }
         },
         "item_5": {
           "type": "item_5",
-          "settings": {}
+          "settings": {
+            "text_1": "Homegrown with Care",
+            "copy_2": "A homegrown brand built around thoughtful design and everyday needs."
+          }
         },
         "item_6": {
           "type": "item_6",
-          "settings": {}
+          "settings": {
+            "text_1": "Accessible Fashion",
+            "text_2": "Quality, comfort, and style at affordable prices."
+          }
         }
       },
       "block_order": [
@@ -44,62 +81,79 @@
         "item_4",
         "item_5",
         "item_6"
-      ]
+      ],
+      "settings": {
+        "text_1": "What we stand for",
+        "text_2": "Six quiet rules we come back to every time we design a new piece."
+      }
     },
     "content_4": {
       "type": "about-4",
-      "settings": {},
-      "blocks": {
-        "item_1": {
-          "type": "item_1",
-          "settings": {}
-        },
-        "item_2": {
-          "type": "item_2",
-          "settings": {}
-        },
-        "item_3": {
-          "type": "item_3",
-          "settings": {}
-        },
-        "item_4": {
-          "type": "item_4",
-          "settings": {}
-        },
-        "item_5": {
-          "type": "item_5",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5"
-      ]
-    },
-    "content_5": {
-      "type": "about-5",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
           "settings": {
-            "link_1": "/collections/all"
+            "text_1": "24",
+            "text_2": "2024",
+            "text_3": "The Beginning",
+            "copy_4": "A simple idea took shape, laying the foundation for Krithi Weaves — a brand built around comfort, thoughtful design, and accessible fashion."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "link_1": "/pages/contact"
+            "text_1": "25",
+            "text_2": "2025",
+            "text_3": "Finding Our Identity",
+            "copy_4": "We focused on building collections that bring together everyday comfort, timeless aesthetics, and affordability, staying true to the vision we started with."
+          }
+        },
+        "item_3": {
+          "type": "item_3",
+          "settings": {
+            "text_1": "26",
+            "text_2": "2026",
+            "text_3": "Growing Together",
+            "copy_4": "A big step forward. We established our own production unit, welcomed customers from different places, and began building a community around Krithi Weaves. From a simple idea to a growing community. And we're just getting started."
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
+      "settings": {
+        "text_1": "Our journey so far",
+        "text_2": "Every brand has a beginning. Ours started with a simple idea and has grown into something much more meaningful."
+      }
+    },
+    "content_5": {
+      "type": "about-5",
+      "blocks": {
+        "item_1": {
+          "type": "item_1",
+          "settings": {
+            "link_1": "/collections/all",
+            "text_2": "Shop the collection"
+          }
+        },
+        "item_2": {
+          "type": "item_2",
+          "settings": {
+            "link_1": "/pages/contact",
+            "text_2": "Get in touch"
           }
         }
       },
       "block_order": [
         "item_1",
         "item_2"
-      ]
+      ],
+      "settings": {
+        "text_1": "Find Your Everyday Favourite",
+        "copy_2": "Discover clothing that brings together comfort, simplicity, and timeless style."
+      }
     }
   },
   "order": [
