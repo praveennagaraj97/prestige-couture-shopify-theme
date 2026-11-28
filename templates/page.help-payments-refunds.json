@@ -32,15 +32,15 @@
         "item_2": {
           "type": "item_2",
           "settings": {
-            "text_1": "Failed or pending payments",
-            "copy_2": "If amount is debited but order is not created, the gateway auto-reverses in most cases within banking timelines."
+            "text_1": "Having trouble with a payment?",
+            "copy_2": "Sometimes a payment may fail or remain pending due to a bank, network or payment gateway issue. If money has been debited but your order hasn't been confirmed, please contact us with your transaction details."
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "Refund processing",
-            "copy_2": "Approved refunds are initiated quickly from our side and settle to your original source depending on bank/payment partner speed."
+            "text_1": "Refunds made clear",
+            "copy_2": "For approved returns, refunds are processed to the original payment method used during checkout. Refund processing generally takes 3–4 working days once approved."
           }
         }
       },
@@ -59,29 +59,57 @@
         "item_1": {
           "type": "item_1",
           "settings": {
-            "text_1": "My amount was debited but order failed. What now?",
-            "copy_2": "This is usually an auto-reversal case. Most banks reflect the refund in 3–7 working days. If it crosses that, share the transaction reference with us."
+            "text_1": "What payment methods do you accept?",
+            "copy_2": "We currently accept UPI payments through the payment options available at checkout."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "text_1": "Will my refund come to the same payment method?",
-            "copy_2": "Yes, refunds are initiated to the original payment source used at checkout. Timelines depend on your bank, card network, or UPI app."
+            "text_1": "Do you offer Cash on Delivery?",
+            "copy_2": "No. We currently accept prepaid orders only. Cash on Delivery is not available."
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "How are COD refunds processed?",
-            "copy_2": "For COD orders we process refunds to your provided bank account or UPI ID after return quality checks are completed."
+            "text_1": "My payment was successful, but I haven't received an order confirmation. What should I do?",
+            "copy_2": "Please check your email and WhatsApp first. If you haven't received confirmation, contact our support team with your registered contact details and payment transaction reference. We'll help verify the payment and order status."
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "text_1": "Can I get a payment invoice for my order?",
-            "copy_2": "Yes. You can request an invoice from support using your order ID and registered contact details, and we will share it promptly."
+            "text_1": "My payment failed, but the amount was deducted. Will I get my money back?",
+            "copy_2": "In some cases, a failed transaction may take time to be reversed by your bank or payment provider. If the amount has been debited and your order hasn't been confirmed, share your transaction reference with us so we can help check the status."
+          }
+        },
+        "item_1_ynhBjT": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Where will my refund be credited?",
+            "copy_2": "Approved refunds are processed to the original payment method used when placing your order."
+          }
+        },
+        "item_2_WTRe3W": {
+          "type": "item_2",
+          "settings": {
+            "text_1": "How long does a refund take?",
+            "copy_2": "Refund processing generally takes 3–4 working days once the return has been approved. The time taken for the amount to appear in your account may also depend on your bank or payment provider"
+          }
+        },
+        "item_1_QWTNhJ": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Can I receive a refund to a different bank account or UPI ID?",
+            "copy_2": "Refunds are processed to the original payment method used for the purchase. If you have an issue with that payment method, please contact our support team for assistance."
+          }
+        },
+        "item_1_VRyQcN": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Will I receive an invoice for my purchase?",
+            "copy_2": "Your order confirmation contains your purchase details. If you need assistance with your invoice, contact us with your order ID."
           }
         }
       },
@@ -89,7 +117,11 @@
         "item_1",
         "item_2",
         "item_3",
-        "item_4"
+        "item_4",
+        "item_1_ynhBjT",
+        "item_2_WTRe3W",
+        "item_1_QWTNhJ",
+        "item_1_VRyQcN"
       ],
       "settings": {
         "text_1": "Payments & Refunds FAQ",
@@ -101,7 +133,7 @@
       "settings": {
         "text_1": "Need more help",
         "text_2": "Need more help?",
-        "text_3": "Our support team can help with order-specific questions.",
+        "text_3": "For payment-related concerns, please share your order ID or transaction reference with our team.",
         "link_4": "/pages/contact",
         "text_5": "Contact support"
       }
