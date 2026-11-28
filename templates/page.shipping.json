@@ -11,26 +11,51 @@
   "sections": {
     "content_1": {
       "type": "shipping-1",
-      "settings": {}
+      "settings": {
+        "text_1": "Shipping Info",
+        "text_2": "A little closer to your doorstep.",
+        "copy_3": "We want every Krithi Weaves order to reach you safely and in good time. Here's what you can expect once you've placed your order.",
+        "link_back": "",
+        "text_back": "Back to help center",
+        "text_4": "Dispatch in 48h",
+        "text_5": "Free over ₹999",
+        "text_6": "Ships across India"
+      }
     },
     "content_2": {
       "type": "shipping-2",
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "1",
+            "text_2": "Ordered",
+            "text_3": "Payment confirmed"
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "2",
+            "text_2": "Packed",
+            "text_3": "Within 24 hours"
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "3",
+            "text_2": "Dispatched",
+            "text_3": "Tracking shared"
+          }
         },
         "item_4": {
           "type": "item_4",
-          "settings": {}
+          "settings": {
+            "text_1": "4",
+            "text_2": "Delivered",
+            "text_3": "Fabric in hand"
+          }
         }
       },
       "block_order": [
@@ -39,26 +64,78 @@
         "item_3",
         "item_4"
       ],
-      "settings": {}
+      "settings": {
+        "text_1": "Order timeline",
+        "text_2": "Your order, in stages",
+        "text_3": "Where your order is, and when."
+      }
     },
     "content_3": {
       "type": "shipping-3",
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "Zone 1",
+            "text_2": "Metro cities",
+            "text_3": "Bengaluru, Mumbai, Delhi, Chennai, Hyderabad, Kolkata, Pune",
+            "text_4": "Delivery window",
+            "text_5": "2–4 working days",
+            "text_6": "Charge",
+            "text_7": "₹49",
+            "text_8": "Free over",
+            "text_9": "₹999",
+            "text_10": "Partners",
+            "text_11": "Delhivery, Blue Dart"
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "Zone 2",
+            "text_2": "Rest of India",
+            "text_3": "All other PIN codes across India",
+            "text_4": "Delivery window",
+            "text_5": "4–7 working days",
+            "text_6": "Charge",
+            "text_7": "₹99",
+            "text_8": "Free over",
+            "text_9": "₹1499",
+            "text_10": "Partners",
+            "text_11": "Delhivery, India Post"
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "Zone 3",
+            "text_2": "South Asia",
+            "text_3": "Sri Lanka, Nepal, Bhutan, Bangladesh",
+            "text_4": "Delivery window",
+            "text_5": "7–10 working days",
+            "text_6": "Charge",
+            "text_7": "₹599",
+            "text_8": "Free over",
+            "text_9": "₹4999",
+            "text_10": "Partners",
+            "text_11": "DHL, Aramex"
+          }
         },
         "item_4": {
           "type": "item_4",
-          "settings": {}
+          "settings": {
+            "text_1": "Zone 4",
+            "text_2": "Rest of the world",
+            "text_3": "UK, US, Canada, EU, Australia, Singapore, UAE",
+            "text_4": "Delivery window",
+            "text_5": "7–12 working days",
+            "text_6": "Charge",
+            "text_7": "From ₹899",
+            "text_8": "Free over",
+            "text_9": "₹7499",
+            "text_10": "Partners",
+            "text_11": "DHL Express, FedEx"
+          }
         }
       },
       "block_order": [
@@ -67,30 +144,48 @@
         "item_3",
         "item_4"
       ],
-      "settings": {}
+      "settings": {
+        "text_1": "Where we ship",
+        "text_2": "Timelines and charges by region. All windows count working days from dispatch, not order."
+      }
     },
     "content_4": {
       "type": "shipping-4",
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "How do I track my order?",
+            "copy_2": "The moment your order ships, we send you the tracking link via email and WhatsApp. You can also check real-time status from your account page under \"Orders\"."
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "Do you offer cash on delivery?",
+            "copy_2": "Yes — COD is available for orders under ₹5000 across most Indian PIN codes. A small ₹49 convenience fee applies and is visible at checkout."
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "Can I change my delivery address after ordering?",
+            "copy_2": "If your order has not been packed yet (usually within an hour of placing it), we can update the address. Just WhatsApp us the new address with your order number."
+          }
         },
         "item_4": {
           "type": "item_4",
-          "settings": {}
+          "settings": {
+            "text_1": "My order is delayed — what now?",
+            "copy_2": "Occasionally couriers run behind schedule. If the tracker has not moved for 48 hours, drop us a line and we will follow up with our logistics partner right away."
+          }
         },
         "item_5": {
           "type": "item_5",
-          "settings": {}
+          "settings": {
+            "text_1": "Do international orders have customs duties?",
+            "copy_2": "Import duties and local taxes vary by country and are typically collected by the courier upon delivery. Krithi Weaves is not responsible for these charges."
+          }
         }
       },
       "block_order": [
@@ -100,7 +195,10 @@
         "item_4",
         "item_5"
       ],
-      "settings": {}
+      "settings": {
+        "text_1": "Shipping & FAQ",
+        "text_2": "Common questions about delivery, tracking, and charges."
+      }
     }
   },
   "order": [
