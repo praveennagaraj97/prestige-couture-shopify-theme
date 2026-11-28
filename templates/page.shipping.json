@@ -202,6 +202,17 @@
         "text_1": "Shipping & FAQ",
         "text_2": "Common questions about delivery, tracking, and charges."
       }
+    },
+    "help_payments_refunds_4_njKrMM": {
+      "type": "help-payments-refunds-4",
+      "name": "Help Payments Refunds 4",
+      "settings": {
+        "text_1": "Need more help",
+        "text_2": "Need more help?",
+        "text_3": "Have a question about your delivery? Our team will be happy to assist.",
+        "link_4": "",
+        "text_5": "Contact support"
+      }
     }
   },
   "order": [
@@ -209,6 +220,7 @@
     "content_2",
     "content_3",
     "help_payments_refunds_2_MbPUCi",
-    "content_4"
+    "content_4",
+    "help_payments_refunds_4_njKrMM"
   ]
 }
