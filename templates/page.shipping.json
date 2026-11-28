@@ -73,22 +73,6 @@
     "content_3": {
       "type": "shipping-3",
       "blocks": {
-        "item_1": {
-          "type": "item_1",
-          "settings": {
-            "text_1": "Zone 1",
-            "text_2": "Metro cities",
-            "text_3": "Bengaluru, Mumbai, Delhi, Chennai, Hyderabad, Kolkata, Pune",
-            "text_4": "Delivery window",
-            "text_5": "2–4 working days",
-            "text_6": "Charge",
-            "text_7": "₹49",
-            "text_8": "Free over",
-            "text_9": "₹999",
-            "text_10": "Partners",
-            "text_11": "Delhivery, Blue Dart"
-          }
-        },
         "item_2": {
           "type": "item_2",
           "settings": {
@@ -139,14 +123,13 @@
         }
       },
       "block_order": [
-        "item_1",
         "item_2",
         "item_3",
         "item_4"
       ],
       "settings": {
-        "text_1": "Where we ship",
-        "text_2": "Timelines and charges by region. All windows count working days from dispatch, not order."
+        "text_1": "Shipping across India",
+        "text_2": "We currently deliver across serviceable PIN codes in India."
       }
     },
     "content_4": {
