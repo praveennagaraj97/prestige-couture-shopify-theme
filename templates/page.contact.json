@@ -23,14 +23,14 @@
           "type": "item_2",
           "settings": {
             "link_1": "",
-            "text_2": "hello@krithiweaves.com"
+            "text_2": "info@krithiweaves.com"
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
             "link_1": "",
-            "text_2": "+91 98765 43210"
+            "text_2": "+91   85905 54142"
           }
         }
       },
@@ -43,7 +43,7 @@
         "link_back": "",
         "text_back": "Back to help center",
         "text_1": "Get in touch",
-        "text_2": "Let's talk",
+        "text_2": "We're just a message away.",
         "text_3": "Back to help center"
       }
     },
