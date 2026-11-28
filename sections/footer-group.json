@@ -32,8 +32,24 @@
             "text_1": "Orders"
           }
         },
+        "item_4_7DWB7h": {
+          "type": "item_4",
+          "settings": {
+            "link_1": "",
+            "text_2": "About"
+          }
+        },
+        "item_4_t4zN8X": {
+          "type": "item_4",
+          "disabled": true,
+          "settings": {
+            "link_1": "",
+            "text_2": "About"
+          }
+        },
         "item_3": {
           "type": "item_4",
+          "disabled": true,
           "settings": {
             "link_1": "/pages/about",
             "text_2": "About"
@@ -41,6 +57,7 @@
         },
         "item_4": {
           "type": "item_5",
+          "disabled": true,
           "settings": {
             "link_1": "/pages/factories",
             "text_2": "Factories"
@@ -48,6 +65,7 @@
         },
         "item_5": {
           "type": "item_6",
+          "disabled": true,
           "settings": {
             "link_1": "/pages/careers",
             "text_2": "Careers"
@@ -107,6 +125,8 @@
         "item_0",
         "item_1",
         "item_2",
+        "item_4_7DWB7h",
+        "item_4_t4zN8X",
         "item_3",
         "item_4",
         "item_5",
@@ -138,7 +158,22 @@
     },
     "whatsapp_chat": {
       "type": "whatsapp-chat-widget",
-      "settings": {}
+      "settings": {
+        "enabled": true,
+        "whatsapp_number": "918590554142",
+        "brand_name": "Krithi Weaves",
+        "status_text": "Online support",
+        "welcome_heading": "Welcome to Krithi Weaves",
+        "welcome_copy": "Need help with sizing, fabric, or an order? Tell us what you are looking for and we will help you choose.",
+        "timestamp_label": "Now",
+        "support_label": "CLOTHING & ORDER SUPPORT",
+        "support_copy": "Ask us about fit, fabric, product availability, or your order. We are happy to help.",
+        "default_message": "Hi Krithi Weaves! I need help choosing the right size for a piece. Could you guide me?",
+        "message_label": "Your message",
+        "continue_label": "Continue on WhatsApp",
+        "launcher_label": "Chat with Krithi Weaves on WhatsApp",
+        "close_label": "Close WhatsApp chat"
+      }
     }
   },
   "order": [
