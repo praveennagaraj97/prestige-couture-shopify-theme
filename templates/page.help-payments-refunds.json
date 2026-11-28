@@ -1,53 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "content_1": {
       "type": "help-payments-refunds-1",
       "settings": {
-        "link_2": "/pages/help"
+        "text_1": "Simple payments. Clear information.",
+        "link_2": "/pages/help",
+        "text_3": "Back to help center",
+        "text_4": "Payments & Refunds",
+        "copy_5": "We've kept the payment process straightforward so you can complete your purchase with ease. Here's everything you need to know about payments and refunds at Krithi Weaves."
       }
     },
     "content_2": {
       "type": "help-payments-refunds-2",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "Pay conveniently with UPI",
+            "copy_2": "We currently accept prepaid payments through UPI. You can select the available UPI payment option at checkout to complete your purchase."
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "Failed or pending payments",
+            "copy_2": "If amount is debited but order is not created, the gateway auto-reverses in most cases within banking timelines."
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "Refund processing",
+            "copy_2": "Approved refunds are initiated quickly from our side and settle to your original source depending on bank/payment partner speed."
+          }
         }
       },
       "block_order": [
         "item_1",
         "item_2",
         "item_3"
-      ]
+      ],
+      "settings": {
+        "text_1": "Payments & Refunds highlights"
+      }
     },
     "content_3": {
       "type": "help-payments-refunds-3",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
-          "settings": {}
+          "settings": {
+            "text_1": "My amount was debited but order failed. What now?",
+            "copy_2": "This is usually an auto-reversal case. Most banks reflect the refund in 3–7 working days. If it crosses that, share the transaction reference with us."
+          }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
+          "settings": {
+            "text_1": "Will my refund come to the same payment method?",
+            "copy_2": "Yes, refunds are initiated to the original payment source used at checkout. Timelines depend on your bank, card network, or UPI app."
+          }
         },
         "item_3": {
           "type": "item_3",
-          "settings": {}
+          "settings": {
+            "text_1": "How are COD refunds processed?",
+            "copy_2": "For COD orders we process refunds to your provided bank account or UPI ID after return quality checks are completed."
+          }
         },
         "item_4": {
           "type": "item_4",
-          "settings": {}
+          "settings": {
+            "text_1": "Can I get a payment invoice for my order?",
+            "copy_2": "Yes. You can request an invoice from support using your order ID and registered contact details, and we will share it promptly."
+          }
         }
       },
       "block_order": [
@@ -55,12 +90,20 @@
         "item_2",
         "item_3",
         "item_4"
-      ]
+      ],
+      "settings": {
+        "text_1": "Payments & Refunds FAQ",
+        "text_2": "Short answers to the most common questions for this topic."
+      }
     },
     "content_4": {
       "type": "help-payments-refunds-4",
       "settings": {
-        "link_4": "/pages/contact"
+        "text_1": "Need more help",
+        "text_2": "Need more help?",
+        "text_3": "Our support team can help with order-specific questions.",
+        "link_4": "/pages/contact",
+        "text_5": "Contact support"
       }
     }
   },
