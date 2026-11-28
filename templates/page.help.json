@@ -1,47 +1,76 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "content_1": {
       "type": "help-1",
-      "settings": {}
+      "settings": {
+        "text_1": "Help Center",
+        "text_2": "How can we help?"
+      }
     },
     "content_2": {
       "type": "help-2",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
           "settings": {
-            "link_1": "/pages/help-orders-tracking"
+            "link_1": "/pages/help-orders-tracking",
+            "text_2": "Orders & tracking",
+            "text_3": "Check status, edit before dispatch, or cancel an order.",
+            "text_4": "Read guide"
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "link_1": "/pages/shipping"
+            "link_1": "/pages/shipping",
+            "text_2": "Shipping & delivery",
+            "text_3": "Timelines, charges, and where we ship.",
+            "text_4": "Read guide"
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "link_1": "/pages/returns"
+            "link_1": "/pages/returns",
+            "text_2": "Returns & exchanges",
+            "text_3": "How and when to send a piece back.",
+            "text_4": "Read guide"
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "link_1": "/pages/help-sizing-fit"
+            "link_1": "/pages/help-sizing-fit",
+            "text_2": "Sizing & fit",
+            "text_3": "Find your size with our measurement guide.",
+            "text_4": "Read guide"
           }
         },
         "item_5": {
           "type": "item_5",
           "settings": {
-            "link_1": "/pages/help-payments-refunds"
+            "link_1": "/pages/help-payments-refunds",
+            "text_2": "Payments & refunds",
+            "text_3": "Accepted methods, failed payments, refund timelines.",
+            "text_4": "Read guide"
           }
         },
         "item_6": {
           "type": "item_6",
           "settings": {
-            "link_1": "/pages/contact"
+            "link_1": "/pages/contact",
+            "text_2": "Contact & support",
+            "text_3": "Reach us on email, chat, or phone.",
+            "text_4": "Read guide"
           }
         }
       },
@@ -52,32 +81,42 @@
         "item_4",
         "item_5",
         "item_6"
-      ]
+      ],
+      "settings": {
+        "text_1": "Browse topics"
+      }
     },
     "content_3": {
       "type": "help-3",
-      "settings": {},
       "blocks": {
         "item_1": {
           "type": "item_1",
           "settings": {
-            "link_1": "https://wa.me/919876543210"
+            "link_1": "https://wa.me/919876543210",
+            "text_2": "Chat with us",
+            "text_3": "Quickest path — our team usually replies within the hour on working days.",
+            "text_4": "Open WhatsApp"
           }
         },
         "item_2": {
           "type": "item_2",
-          "settings": {}
-        },
-        "item_3": {
-          "type": "item_3",
-          "settings": {}
+          "settings": {
+            "link_1": "",
+            "text_2": "Send an email",
+            "text_3": "For detailed queries, wholesale, or anything that needs attachments.",
+            "text_4": "hello@krithiweaves.com"
+          }
         }
       },
       "block_order": [
         "item_1",
-        "item_2",
-        "item_3"
-      ]
+        "item_2"
+      ],
+      "settings": {
+        "text_1": "Contact support",
+        "text_2": "Still need help?",
+        "text_3": "Three quick ways to reach a human. Pick whichever fits your day."
+      }
     }
   },
   "order": [
