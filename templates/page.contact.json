@@ -44,26 +44,18 @@
         "text_back": "Back to help center",
         "text_1": "Get in touch",
         "text_2": "We're just a message away.",
-        "text_3": "Back to help center"
+        "text_3": "Whether you need help choosing a size, have a question about a product or want an update on your order, we're always happy to hear from you."
       }
     },
     "content_2": {
       "type": "contact-2",
       "blocks": {
-        "item_1": {
-          "type": "item_1",
-          "settings": {
-            "text_1": "Visit the atelier",
-            "text_2": "No. 47, Lavelle Road, Bengaluru – 560001, India",
-            "text_3": "Walk-in fittings by appointment"
-          }
-        },
         "item_2": {
           "type": "item_2",
           "settings": {
             "text_1": "Write to us",
-            "text_2": "hello@krithiweaves.com",
-            "text_3": "Replies within one working day"
+            "text_2": "info@krithiweaves.com",
+            "text_3": "For general enquiries or detailed assistance, send us an email. Include your order number whenever your query is related to an existing purchase."
           }
         },
         "item_3": {
@@ -71,20 +63,19 @@
           "settings": {
             "text_1": "Call or WhatsApp",
             "text_2": "+91 98765 43210",
-            "text_3": "Mon – Sat, 10 am – 7 pm IST"
+            "text_3": "Have a quick question? Message us on WhatsApp for assistance with product details, sizing, orders, returns and more."
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "text_1": "Studio hours",
+            "text_1": "Customer support hours",
             "text_2": "Monday to Saturday",
             "text_3": "10:00 am – 7:00 pm IST"
           }
         }
       },
       "block_order": [
-        "item_1",
         "item_2",
         "item_3",
         "item_4"
@@ -130,36 +121,50 @@
         "item_1": {
           "type": "item_1",
           "settings": {
-            "text_1": "How do I find my right size?",
-            "copy_2": "Every product page has a garment-specific size guide with actual bust, waist, and length measurements. If you are between sizes, WhatsApp us a quick note with your measurements and we will recommend the best fit from the current batch."
+            "text_1": "How can I contact Krithi Weaves?",
+            "copy_2": "You can reach us through WhatsApp at +91 85905 54142 or email us at info@krithiweaves.com."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "text_1": "How long does shipping take?",
-            "copy_2": "Most orders within India dispatch within 48 hours and arrive in 3–6 working days. International orders take 7–10 working days after dispatch. Tracking is shared the moment the parcel leaves the studio."
+            "text_1": "When is customer support available?",
+            "copy_2": "Our customer support team is available Monday to Saturday, from 10:00 AM to 7:00 PM IST."
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "Can I return or exchange a piece?",
-            "copy_2": "Yes — exchanges are free within 7 days of delivery, provided the piece is unworn with tags intact. Refunds are processed within 5–7 working days of us receiving the return. Sale items are eligible for exchanges only."
+            "text_1": "Can I contact you for help with choosing a product?",
+            "copy_2": "Absolutely. If you have questions about a design, fabric, available sizes or garment measurements, get in touch with us. We'll be happy to help."
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "text_1": "Do you take wholesale or bulk orders?",
-            "copy_2": "We work with a small number of boutiques and studios across India. Please write to hello@krithiweaves.com with \"Wholesale\" in the subject and we will share our line-sheet within two working days."
+            "text_1": "Can I ask for help with my existing order?",
+            "copy_2": "Yes. Share your order ID along with your question through WhatsApp or email, and our team will assist you."
+          }
+        },
+        "item_1_BLFTVL": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Where can I ask about returns or exchanges?",
+            "copy_2": "You can contact our support team through WhatsApp or email. Please include your order ID so we can assist you more efficiently."
           }
         },
         "item_5": {
           "type": "item_5",
           "settings": {
-            "text_1": "How should I care for the fabric?",
-            "copy_2": "Machine wash cold, inside out, with a mild detergent. Line dry in shade. Do not wring or tumble dry. A quick steam-iron on low keeps the weave looking crisp without compromising softness."
+            "text_1": "Can I contact you for a size recommendation before purchasing?",
+            "copy_2": "Of course. Share the product you're interested in along with your measurements. We'll help you understand the sizing options available."
+          }
+        },
+        "item_1_MWQNrH": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Do you accept enquiries through email?",
+            "copy_2": "Yes. Write to info@krithiweaves.com for product enquiries, order assistance, returns, exchanges or other questions."
           }
         }
       },
@@ -168,7 +173,9 @@
         "item_2",
         "item_3",
         "item_4",
-        "item_5"
+        "item_1_BLFTVL",
+        "item_5",
+        "item_1_MWQNrH"
       ],
       "settings": {
         "text_1": "Frequently asked",
