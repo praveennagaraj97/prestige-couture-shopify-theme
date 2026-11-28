@@ -18,7 +18,7 @@
         "link_back": "",
         "text_back": "Back to help center",
         "text_4": "Dispatch in 48h",
-        "text_5": "Free over ₹999",
+        "text_5": "Free shipping on orders above ₹799",
         "text_6": "Ships across India"
       }
     },
@@ -29,16 +29,16 @@
           "type": "item_1",
           "settings": {
             "text_1": "1",
-            "text_2": "Ordered",
-            "text_3": "Payment confirmed"
+            "text_2": "Order placed",
+            "text_3": "Your order is confirmed once the payment is successfully completed. You'll receive confirmation through email and WhatsApp."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
             "text_1": "2",
-            "text_2": "Packed",
-            "text_3": "Within 24 hours"
+            "text_2": "Order preparation",
+            "text_3": "We carefully prepare your selected pieces for dispatch. Orders are generally processed within 1–2 working days."
           }
         },
         "item_3": {
@@ -46,7 +46,7 @@
           "settings": {
             "text_1": "3",
             "text_2": "Dispatched",
-            "text_3": "Tracking shared"
+            "text_3": "Once your parcel leaves us, we'll share the tracking details so you can follow its journey."
           }
         },
         "item_4": {
@@ -54,7 +54,7 @@
           "settings": {
             "text_1": "4",
             "text_2": "Delivered",
-            "text_3": "Fabric in hand"
+            "text_3": "Your order makes its way to your delivery address. Most deliveries across India take approximately 4–7 days after dispatch."
           }
         }
       },
