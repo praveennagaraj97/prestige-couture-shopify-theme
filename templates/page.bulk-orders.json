@@ -15,7 +15,7 @@
         "text_1": "Bulk Orders",
         "text_2": "Bulk & Custom Orders",
         "text_3": "Your vision. Our craftsmanship.",
-        "copy_4": "Looking to stock your boutique, build your own clothing collection or source garments for your business? Krithi Weaves brings together curated women's ethnic wear and in-house stitching to make bulk sourcing simpler.\nFrom ready-to-order styles to custom designs, we work with businesses that value quality, thoughtful details and dependable production.",
+        "copy_4": "Looking to stock your boutique, build your own clothing collection or source garments for your business? Krithi Weaves brings together curated women's ethnic wear and in-house stitching to make bulk sourcing simpler.\nFrom ready-to-order styles to custom designs, we work with businesses that value quality, thoughtful details and dependable production.\nMinimum order: 10 pieces",
         "text_5": "Start an enquiry"
       }
     },
@@ -25,43 +25,43 @@
         "item_1": {
           "type": "item_1",
           "settings": {
-            "text_1": "Volume pricing",
-            "text_2": "Discounts from 10% on 50+ pieces, scaling up to 30% on 500+ orders."
+            "text_1": "Quantity-based pricing",
+            "text_2": "Our bulk pricing is structured around order quantities, giving businesses access to pricing tiers that suit their requirements."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "text_1": "Custom tailoring",
-            "text_2": "Minor design tweaks — sleeve length, neckline, pocket — at no extra charge."
+            "text_1": "In-house stitching",
+            "text_2": "With our own stitching unit, we stay closely involved in garment production, finishing and quality."
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "Branded tags",
-            "text_2": "Your logo on woven labels, hang tags, and packaging. MOQ 50 units."
+            "text_1": "Custom designs",
+            "text_2": "Have a design in mind? We can discuss custom styles and stitching requirements based on your preferences and order quantity."
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "text_1": "Single point of contact",
-            "text_2": "One dedicated account manager from enquiry through delivery."
+            "text_1": "Personal assistance",
+            "text_2": "From your first enquiry to order confirmation, our team will help you understand product options, customisation possibilities and pricing."
           }
         },
         "item_5": {
           "type": "item_5",
           "settings": {
-            "text_1": "Fast turnaround",
-            "text_2": "15–21 days for stock styles, 30–45 days for custom runs."
+            "text_1": "Reliable production",
+            "text_2": "Our estimated production timeline is 15–21 days, depending on the order requirements and final confirmation."
           }
         },
         "item_6": {
           "type": "item_6",
           "settings": {
-            "text_1": "For every team",
-            "text_2": "Used by yoga studios, cafes, schools, hospitality, and corporate gifts."
+            "text_1": "A collection for your business",
+            "text_2": "Explore women's ethnic wear styles suited to boutiques, resellers and retail businesses looking to build their collections."
           }
         }
       },
@@ -75,7 +75,7 @@
       ],
       "settings": {
         "text_1": "Why bulk with us",
-        "text_2": "Why bulk with Krithi",
+        "text_2": "Why choose Krithi Weaves?",
         "text_3": "Quiet quality at fair prices, for 30 pieces or 3,000."
       }
     },
@@ -85,25 +85,25 @@
         "item_1": {
           "type": "item_1",
           "settings": {
-            "text_1": "30 – 99 pieces",
+            "text_1": "10+ pieces",
             "text_2": "10%",
             "text_3": "off",
-            "text_4": "All stock colours & sizes",
-            "text_5": "Shared account manager",
-            "text_6": "21-day dispatch"
+            "text_4": "Quantity-based pricing",
+            "text_5": "Stock styles available",
+            "text_6": "Custom designs available"
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
             "text_1": "Most popular",
-            "text_2": "100 – 499 pieces",
+            "text_2": "50+ pieces",
             "text_3": "18%",
             "text_4": "off",
-            "text_5": "Minor design customisation",
-            "text_6": "Dedicated account manager",
-            "text_7": "18-day dispatch",
-            "text_8": "Free branded hang tags"
+            "text_5": "Better bulk pricing",
+            "text_6": "Design customisation",
+            "text_7": "Dedicated order support",
+            "text_8": ""
           }
         },
         "item_3": {
@@ -126,7 +126,7 @@
       ],
       "settings": {
         "text_1": "Volume pricing",
-        "text_2": "Discounts apply per order, across any mix of stock styles."
+        "text_2": "Better pricing for bigger orders. The more you order, the better the value."
       }
     },
     "content_4": {
