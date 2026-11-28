@@ -53,35 +53,112 @@
         "text_1": "Sizing & Fit highlights"
       }
     },
+    "shipping_2_AKUGBB": {
+      "type": "shipping-2",
+      "blocks": {
+        "item_1_dhGn6w": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "1",
+            "text_2": "Check the product size guide",
+            "text_3": "Open the product you're interested in and review its available sizes and garment measurements."
+          }
+        },
+        "item_2_QFLkrG": {
+          "type": "item_2",
+          "settings": {
+            "text_1": "2",
+            "text_2": "Compare with a garment you own",
+            "text_3": "Choose a similar garment that fits you comfortably. Compare its measurements with the details listed on our product page."
+          }
+        },
+        "item_3_LaMgrk": {
+          "type": "item_3",
+          "settings": {
+            "text_1": "3",
+            "text_2": "Consider your preferred fit",
+            "text_3": "Think about how you like your clothes to feel. You may prefer a closer fit or a little extra room for everyday comfort."
+          }
+        },
+        "item_4_BGqrae": {
+          "type": "item_4",
+          "settings": {
+            "text_1": "4",
+            "text_2": "Ask us if you're unsure",
+            "text_3": "If you need help interpreting the measurements, send us a WhatsApp message. We'll be happy to guide you."
+          }
+        }
+      },
+      "block_order": [
+        "item_1_dhGn6w",
+        "item_2_QFLkrG",
+        "item_3_LaMgrk",
+        "item_4_BGqrae"
+      ],
+      "name": "Your order, in stages",
+      "settings": {
+        "text_1": "Order timeline",
+        "text_2": "How to choose your size",
+        "text_3": "."
+      }
+    },
     "content_3": {
       "type": "help-sizing-fit-3",
       "blocks": {
         "item_1": {
           "type": "item_1",
           "settings": {
-            "text_1": "Where is the size chart on product pages?",
-            "copy_2": "Open any product and use the \"Size guide\" option near size selection. It includes garment dimensions and basic measuring instructions."
+            "text_1": "Which sizes are available at Krithi Weaves?",
+            "copy_2": "Our collections include sizes from XS to 5XL, as well as Free Size options on selected styles. Available sizes are mentioned on individual product pages."
           }
         },
         "item_2": {
           "type": "item_2",
           "settings": {
-            "text_1": "I am between two sizes. Which one should I pick?",
-            "copy_2": "For a closer fit choose the smaller size; for easier day-long comfort pick the larger one. You can also contact support for style-specific guidance."
+            "text_1": "Where can I find the measurements for a product?",
+            "copy_2": "You'll find garment measurements on the respective product page. We recommend checking them before selecting your size."
           }
         },
         "item_3": {
           "type": "item_3",
           "settings": {
-            "text_1": "If size is wrong, can I exchange only for size?",
-            "copy_2": "Yes. Size exchanges are supported based on stock availability. Initiate the request within the return/exchange window shown in policy."
+            "text_1": "Are the measurements based on body size or garment size?",
+            "copy_2": "The measurements displayed on our product pages are garment measurements. Comparing them with a similar garment you already own can help you understand the fit."
           }
         },
         "item_4": {
           "type": "item_4",
           "settings": {
-            "text_1": "Can someone help me measure correctly?",
-            "copy_2": "Yes. Share your current best-fitting garment measurements or body measurements on chat and we will help map them to our size chart."
+            "text_1": "What does Free Size mean?",
+            "copy_2": "Free Size refers to a garment designed to accommodate a range of sizes rather than a single standard size. The actual measurements are provided on the individual product page, so please check them before ordering"
+          }
+        },
+        "item_1_A3CWGe": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Where is the size chart on product pages?",
+            "copy_2": "Open any product and use the \"Size guide\" option near size selection. It includes garment dimensions and basic measuring instructions."
+          }
+        },
+        "item_2_mzKzLG": {
+          "type": "item_2",
+          "settings": {
+            "text_1": "What if I'm between two sizes?",
+            "copy_2": "Consider the garment measurements and the fit you prefer. If you're still unsure, share your measurements with us on WhatsApp and we'll help you choose."
+          }
+        },
+        "item_1_MQkmBi": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Can I get help choosing the right size?",
+            "copy_2": "Of course. Send us the product name or link along with your measurements through WhatsApp. Our team will help you understand the available sizing options."
+          }
+        },
+        "item_2_Q4bqFM": {
+          "type": "item_2",
+          "settings": {
+            "text_1": "Can I exchange a product if the size doesn't fit?",
+            "copy_2": "Yes. Size exchanges can be requested within 5 days of delivery, subject to the availability of the requested size."
           }
         }
       },
@@ -89,7 +166,11 @@
         "item_1",
         "item_2",
         "item_3",
-        "item_4"
+        "item_4",
+        "item_1_A3CWGe",
+        "item_2_mzKzLG",
+        "item_1_MQkmBi",
+        "item_2_Q4bqFM"
       ],
       "settings": {
         "text_1": "Sizing & Fit FAQ",
@@ -100,16 +181,17 @@
       "type": "help-sizing-fit-4",
       "settings": {
         "text_1": "Need more help",
-        "text_2": "Need more help?",
-        "text_3": "Our support team can help with order-specific questions.",
+        "text_2": "Need help finding your fit?",
+        "text_3": "A little guidance can make choosing easier. Reach out to us before placing your order.",
         "link_4": "/pages/contact",
-        "text_5": "Contact support"
+        "text_5": "Get size assistance on WhatsApp"
       }
     }
   },
   "order": [
     "content_1",
     "content_2",
+    "shipping_2_AKUGBB",
     "content_3",
     "content_4"
   ]
