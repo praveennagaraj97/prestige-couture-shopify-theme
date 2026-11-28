@@ -23,6 +23,57 @@
         "text_7": "Pickup from home"
       }
     },
+    "help_payments_refunds_2_NVUHtz": {
+      "type": "help-payments-refunds-2",
+      "blocks": {
+        "item_1_cdGGj8": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "A 5-day return & exchange window",
+            "copy_2": "You can request a return or exchange within 5 days of receiving your order."
+          }
+        },
+        "item_2_zBrGKp": {
+          "type": "item_2",
+          "settings": {
+            "text_1": "Keep it in its original condition",
+            "copy_2": "To be eligible for a return or exchange, products must be unused and have their original tags attached."
+          }
+        },
+        "item_1_mYceN8": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Refunds back to your original payment method",
+            "copy_2": "Once your return is reviewed and approved, the refund will be processed to your original payment method. Refund processing generally takes 3–4 working days."
+          }
+        },
+        "item_3_YX9NTC": {
+          "type": "item_3",
+          "settings": {
+            "text_1": "Returns made easier",
+            "copy_2": "Return shipping charges are covered by Krithi Weaves. Get in touch with our team, and we'll guide you through the next steps."
+          }
+        },
+        "item_1_4pbMzC": {
+          "type": "item_1",
+          "settings": {
+            "text_1": "Sale items are included",
+            "copy_2": "Sale and discounted products are also eligible for returns and exchanges within the five-day window, subject to the applicable return conditions."
+          }
+        }
+      },
+      "block_order": [
+        "item_1_cdGGj8",
+        "item_2_zBrGKp",
+        "item_1_mYceN8",
+        "item_3_YX9NTC",
+        "item_1_4pbMzC"
+      ],
+      "name": "Supported methods",
+      "settings": {
+        "text_1": "Payments & Refunds highlights"
+      }
+    },
     "content_2": {
       "type": "returns-2",
       "blocks": {
@@ -193,6 +244,7 @@
   },
   "order": [
     "content_1",
+    "help_payments_refunds_2_NVUHtz",
     "content_2",
     "content_3",
     "content_4"
