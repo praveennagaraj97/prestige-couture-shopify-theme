@@ -3690,18 +3690,6 @@
         "default": "Track, edit, or cancel your order"
       },
       {
-        "type": "url",
-        "id": "link_2",
-        "label": "Link: Back to help center",
-        "default": "/pages/help"
-      },
-      {
-        "type": "text",
-        "id": "text_3",
-        "label": "Text: Back to help center",
-        "default": "Back to help center"
-      },
-      {
         "type": "text",
         "id": "text_4",
         "label": "Text: Orders & Tracking",
@@ -3924,18 +3912,6 @@
         "default": "Payment methods, failures, and refund timelines"
       },
       {
-        "type": "url",
-        "id": "link_2",
-        "label": "Link: Back to help center",
-        "default": "/pages/help"
-      },
-      {
-        "type": "text",
-        "id": "text_3",
-        "label": "Text: Back to help center",
-        "default": "Back to help center"
-      },
-      {
         "type": "text",
         "id": "text_4",
         "label": "Text: Payments & Refunds",
@@ -4156,18 +4132,6 @@
         "id": "text_1",
         "label": "Text: Choose a fit that feels right",
         "default": "Choose a fit that feels right"
-      },
-      {
-        "type": "url",
-        "id": "link_2",
-        "label": "Link: Back to help center",
-        "default": "/pages/help"
-      },
-      {
-        "type": "text",
-        "id": "text_3",
-        "label": "Text: Back to help center",
-        "default": "Back to help center"
       },
       {
         "type": "text",
