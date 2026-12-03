@@ -86,8 +86,6 @@
           "type": "item_1",
           "settings": {
             "text_1": "10+ pieces",
-            "text_2": "10%",
-            "text_3": "off",
             "text_4": "Quantity-based pricing",
             "text_5": "Stock styles available",
             "text_6": "Custom designs available"
@@ -98,8 +96,6 @@
           "settings": {
             "text_1": "Most popular",
             "text_2": "50+ pieces",
-            "text_3": "18%",
-            "text_4": "off",
             "text_5": "Better bulk pricing",
             "text_6": "Design customisation",
             "text_7": "Dedicated order support",
@@ -110,8 +106,6 @@
           "type": "item_3",
           "settings": {
             "text_1": "100+ pieces",
-            "text_2": "30%",
-            "text_3": "off",
             "text_4": "Special bulk pricing",
             "text_5": "Custom design options",
             "text_6": "Ideal for businesses & resellers",

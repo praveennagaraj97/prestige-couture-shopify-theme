@@ -2063,25 +2063,13 @@
     "blocks": [
       {
         "type": "item_1",
-        "name": "30 – 99 pieces10% offAll",
+        "name": "10+ pieces",
         "settings": [
           {
             "type": "text",
             "id": "text_1",
             "label": "Text: 30 – 99 pieces10% offAll — 30 – 99 pieces",
             "default": "30 – 99 pieces"
-          },
-          {
-            "type": "text",
-            "id": "text_2",
-            "label": "Text: 30 – 99 pieces10% offAll — 10%",
-            "default": "10%"
-          },
-          {
-            "type": "text",
-            "id": "text_3",
-            "label": "Text: 30 – 99 pieces10% offAll — off",
-            "default": "off"
           },
           {
             "type": "text",
@@ -2105,7 +2093,7 @@
       },
       {
         "type": "item_2",
-        "name": "Most popular100 – 499 pi",
+        "name": "Most popular tier",
         "settings": [
           {
             "type": "text",
@@ -2118,18 +2106,6 @@
             "id": "text_2",
             "label": "Text: Most popular100 – 499 pi — 100 – 499 pieces",
             "default": "100 – 499 pieces"
-          },
-          {
-            "type": "text",
-            "id": "text_3",
-            "label": "Text: Most popular100 – 499 pi — 18%",
-            "default": "18%"
-          },
-          {
-            "type": "text",
-            "id": "text_4",
-            "label": "Text: Most popular100 – 499 pi — off",
-            "default": "off"
           },
           {
             "type": "text",
@@ -2159,25 +2135,13 @@
       },
       {
         "type": "item_3",
-        "name": "500+ pieces30% offCustom",
+        "name": "100+ pieces",
         "settings": [
           {
             "type": "text",
             "id": "text_1",
             "label": "Text: 500+ pieces30% offCustom — 500+ pieces",
             "default": "500+ pieces"
-          },
-          {
-            "type": "text",
-            "id": "text_2",
-            "label": "Text: 500+ pieces30% offCustom — 30%",
-            "default": "30%"
-          },
-          {
-            "type": "text",
-            "id": "text_3",
-            "label": "Text: 500+ pieces30% offCustom — off",
-            "default": "off"
           },
           {
             "type": "text",
