@@ -39,6 +39,13 @@
             "text_2": "About"
           }
         },
+        "item_4_CaRU8c": {
+          "type": "item_4",
+          "settings": {
+            "link_1": "shopify://pages/testimonials",
+            "text_2": "Testimonials"
+          }
+        },
         "item_4_t4zN8X": {
           "type": "item_4",
           "disabled": true,
@@ -126,6 +133,7 @@
         "item_1",
         "item_2",
         "item_4_7DWB7h",
+        "item_4_CaRU8c",
         "item_4_t4zN8X",
         "item_3",
         "item_4",
